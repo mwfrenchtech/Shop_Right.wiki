@@ -1,4 +1,4 @@
-# Welcome to the : Shop Right Android App Home wiki!
+# Welcome to the **Shop Right** Android App Home wiki!
 
 **# Project Description** 
 
